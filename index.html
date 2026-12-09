@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="description" content="A free bilingual game that teaches you to pause, spot AI deception, and verify before acting.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Scam Drill — Say it or cut it?">
+  <meta property="og:description" content="Eight realistic scam drills. Learn the safe response, not just the red flags. Built for poidh bounty #1586.">
+  <meta property="og:image" content="https://abdallah038.github.io/scam-drill/assets/og.png">
+  <meta property="og:url" content="https://abdallah038.github.io/scam-drill/">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Scam Drill — Say it or cut it?</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to game</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Scam Drill home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.9 7.5 9.5 4.4-1.6 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg>
+      </span>
+      <span><strong>SCAM DRILL</strong><small data-i18n="brandTag">Say it or cut it?</small></span>
+    </a>
+    <button class="language-button" id="language-toggle" type="button" aria-label="التبديل إلى العربية">العربية</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="screen start-screen is-active" id="start-screen" aria-labelledby="start-title">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">FREE 5-MINUTE SAFETY GAME</p>
+        <h1 id="start-title" data-i18n="heroTitle">The voice sounds real.<br><em>Your next move matters.</em></h1>
+        <p class="hero-description" data-i18n="heroDescription">Practice eight realistic messages, calls, and videos. Catch the evidence, choose the safest response, and become the person your family can call before they click.</p>
+        <button class="primary-button hero-button" id="start-button" type="button">
+          <span data-i18n="startButton">Start the safety drill</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+        <ul class="feature-list" aria-label="Game features">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h8M8 10h8M8 14h5M5 3h14v18H5z"/></svg><span data-i18n="featureCases">8 short cases</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.9 7.5 9.5 4.4-1.6 7.5-4.9 7.5-9.5V6L12 3Z"/></svg><span data-i18n="featurePrivacy">No account or tracking</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg><span>English + العربية</span></li>
+        </ul>
+      </div>
+      <div class="hero-demo" aria-hidden="true">
+        <div class="demo-orbit orbit-one"></div><div class="demo-orbit orbit-two"></div>
+        <div class="phone-shell">
+          <div class="phone-speaker"></div>
+          <div class="call-avatar"><svg viewBox="0 0 24 24"><path d="M7 4h3l1.5 4-2 1.5a15 15 0 0 0 5 5L16 13l4 1.5v3c0 1.5-1 2.5-2.5 2.5C9.5 19.5 4.5 14.5 4 6.5 4 5 5 4 7 4Z"/></svg></div>
+          <p class="demo-small">INCOMING CALL · UNKNOWN</p>
+          <h2>Mom, it’s me…</h2>
+          <p class="demo-question">The voice is identical.<br>Is that enough proof?</p>
+          <div class="demo-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="demo-choice safe"><svg viewBox="0 0 24 24"><path d="M7 4h3l1.5 4-2 1.5a15 15 0 0 0 5 5L16 13l4 1.5v3c0 1.5-1 2.5-2.5 2.5C9.5 19.5 4.5 14.5 4 6.5 4 5 5 4 7 4Z"/></svg><span>Call the saved number</span></div>
+          <div class="demo-choice danger"><svg viewBox="0 0 24 24"><path d="M12 4 3 20h18L12 4Z"/><path d="M12 9v5M12 17v.1"/></svg><span>Send money on voice alone</span></div>
+        </div>
+        <div class="floating-note"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.9 7.5 9.5 4.4-1.6 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg><span><strong>PAUSE.</strong><small>Then verify independently.</small></span></div>
+      </div>
+    </section>
+
+    <section class="screen game-screen" id="game-screen" aria-label="Scam drill in progress" hidden>
+      <div class="game-status">
+        <div><span class="status-label" data-i18n="caseLabel">CASE</span> <strong id="round-number">1 / 8</strong></div>
+        <div class="score-pill"><span data-i18n="scoreLabel">SCORE</span> <strong id="live-score">0</strong></div>
+      </div>
+      <div class="progress-track" aria-hidden="true"><div id="progress-fill"></div></div>
+
+      <article class="scenario-card" id="scenario-card">
+        <div class="scenario-header">
+          <span class="channel-icon" id="channel-icon" aria-hidden="true"></span>
+          <div><p class="sender" id="scenario-sender"></p><span class="level-pill" id="scenario-level"></span></div>
+          <span class="difficulty" id="scenario-difficulty"></span>
+        </div>
+        <h2 id="scenario-subject"></h2>
+        <div class="message-box" id="message-box" role="group" aria-label="Message evidence"></div>
+        <p class="instruction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V7a2 2 0 0 1 4 0v4-6a2 2 0 0 1 4 0v6-4a2 2 0 0 1 4 0v7c0 5-3 7-7 7-3 0-5-2-6-4l-4-6a2 2 0 0 1 3-2l2 2"/></svg><span data-i18n="evidenceInstruction">Tap the phrases that help your decision. Green marks your selected evidence.</span></p>
+      </article>
+
+      <fieldset class="verdict-section">
+        <legend data-i18n="verdictQuestion">1. What is your first instinct?</legend>
+        <div class="verdict-grid">
+          <button class="choice-button stop-choice" type="button" data-verdict="stop" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 8 8 8M16 8l-8 8"/></svg><span><strong data-i18n="stopTitle">STOP. Verify first</strong><small data-i18n="stopHint">Something does not add up</small></span></button>
+          <button class="choice-button safe-choice" type="button" data-verdict="safe" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></svg><span><strong data-i18n="safeTitle">Looks safe</strong><small data-i18n="safeHint">The details check out</small></span></button>
+        </div>
+      </fieldset>
+
+      <fieldset class="action-section">
+        <legend data-i18n="actionQuestion">2. What is the safest next move?</legend>
+        <div class="action-list" id="action-list"></div>
+      </fieldset>
+
+      <button class="primary-button submit-button" id="submit-answer" type="button" disabled><span data-i18n="submitAnswer">Check my answer</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+
+      <section class="feedback-card" id="feedback-card" aria-live="polite" hidden>
+        <div class="feedback-heading"><span id="feedback-icon" aria-hidden="true"></span><div><h3 id="feedback-title"></h3><p id="feedback-score"></p></div></div>
+        <div class="score-breakdown" id="score-breakdown"></div>
+        <div class="evidence-review" id="evidence-review"></div>
+        <div class="rule-box"><strong data-i18n="ruleTitle">THE RULE TO REMEMBER</strong><p id="scenario-rule"></p></div>
+        <button class="primary-button" id="next-button" type="button"><span data-i18n="nextCase">Next case</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </section>
+    </section>
+
+    <section class="screen result-screen" id="result-screen" aria-labelledby="result-title" hidden>
+      <div class="result-card" id="result-card">
+        <div class="result-shine" aria-hidden="true"></div>
+        <p class="eyebrow" data-i18n="reportLabel">YOUR VERIFICATION REPORT</p>
+        <div class="result-badge" id="result-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.9 7.5 9.5 4.4-1.6 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div>
+        <div class="final-score"><strong id="final-score">0</strong><span>/100</span></div>
+        <h1 id="result-title">—</h1>
+        <p id="result-message" class="result-message"></p>
+        <div class="result-stats">
+          <div><strong id="correct-verdicts">0/8</strong><span data-i18n="verdictStat">correct calls</span></div>
+          <div><strong id="correct-evidence">0</strong><span data-i18n="evidenceStat">clues caught</span></div>
+          <div><strong id="safe-actions">0/8</strong><span data-i18n="actionStat">safe moves</span></div>
+        </div>
+        <div class="learned-rule"><strong data-i18n="learnedTitle">YOUR NEW HABIT</strong><p data-i18n="learnedRule">Pause. Find an independent channel. Verify before you pay, click, or share a code.</p></div>
+      </div>
+      <div class="share-actions">
+        <button class="primary-button" id="share-button" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8 11 8-4M8 13l8 4"/></svg><span data-i18n="shareResult">Share my result</span></button>
+        <button class="secondary-button" id="download-button" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4-4 4 4 4-4M5 19h14"/></svg><span data-i18n="downloadCard">Download score card</span></button>
+        <a class="text-link" id="score-page-link" href="share/4/" target="_blank" rel="noopener" data-i18n="openScorePage">Open score-specific share page</a>
+      </div>
+      <button class="restart-button" id="restart-button" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2 7M4 4v6h6"/></svg><span data-i18n="playAgain">Play a new shuffle</span></button>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="fictional">All scenarios are fictional and safe. No answers leave your browser.</p>
+    <div><a href="https://poidh.xyz/base/bounty/1586" target="_blank" rel="noopener noreferrer">Built for poidh bounty #1586</a><span>·</span><a href="https://github.com/abdallah038/scam-drill" target="_blank" rel="noopener noreferrer">Open source · MIT</a></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "scam-drill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A bilingual AI-scam verification game for the poidh bounty #1586.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "check": "node --check game.js && node --check scenarios.js && node --check app.js && node --check tests/browser.mjs"
+  },
+  "license": "MIT"
+}
